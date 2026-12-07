@@ -1,16 +1,111 @@
-# React + Vite
+# 🎓 AcadRoute
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Plan Your Courses. Track Your Progress. Shape Your Academic Journey.
 
-Currently, two official plugins are available:
+AcadRoute is a university course prerequisite planner that helps students organize their academic journey, track completed courses, and identify which courses they are eligible to take in upcoming semesters.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It provides a centralized platform for understanding course prerequisites and making informed academic decisions.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 📚 **Course Explorer** — Explore courses across all 8 semesters.
+- ✅ **Course Tracking** — Keep track of completed courses.
+- 🔗 **Prerequisite Mapping** — Understand the relationships between courses.
+- 🎯 **Eligibility Checker** — Identify courses available based on completed prerequisites.
+- 📊 **Student Dashboard** — Monitor academic progress in one place.
+- 🔐 **Secure Authentication** — Student access through institutional email.
+- 📱 **Responsive Design** — Use the platform across desktop and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development and build tooling |
+| React Router | Client-side navigation |
+| Tailwind CSS | Styling |
+| Shadcn/ui | Reusable UI components |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Data storage |
+
+---
+
+## 📁 Project Structure
+
+```text
+AcadRoute/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Dashboard.jsx
+│   │   ├── Notes.jsx
+│   │   └── NotFound.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ElmanTouhid/AcadRoute.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd AcadRoute
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+---
+
+## 🎯 Project Objective
+
+AcadRoute aims to simplify academic course planning by helping students understand prerequisite requirements, track their progress, and make better-informed decisions when selecting courses.
+
+---
+
+## 👨‍💻 Developer
+
+**Elman Touhid**
+
+Computer Science & Engineering Student
+
+- GitHub: [@ElmanTouhid](https://github.com/ElmanTouhid)
+
+---
+
+<p align="center">
+  Made with ❤️ for smarter academic planning.
+</p>
