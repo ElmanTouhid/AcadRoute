@@ -11,11 +11,17 @@ A responsive academic workspace for verified institutional users. Create an acco
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Firebase](https://img.shields.io/badge/Firebase-13-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 
-**[📂 GitHub Repository](https://github.com/ElmanTouhid/AcadRoute) · Deployment: Vercel**
+**[🚀 Live Demo](https://acad-route.vercel.app/) · [📂 GitHub Repository](https://github.com/ElmanTouhid/AcadRoute)**
 
 </div>
 
 ---
+
+## 🌐 Live Application
+
+**Live URL:** [https://acad-route.vercel.app/](https://acad-route.vercel.app/)
+
+Visit the deployed application to explore AcadRoute.
 
 ## ✨ About AcadRoute
 
@@ -226,7 +232,7 @@ The following workflows have been manually tested in the local development envir
 - [x] Notes persist after a browser refresh
 - [x] Sign out and redirect from protected routes
 
-A production deployment should be tested again using its Vercel URL.
+The production application is deployed at [https://acad-route.vercel.app/](https://acad-route.vercel.app/). Re-test the listed workflows on the live deployment when making future releases.
 
 ## 🤖 AI Development Log
 
@@ -248,6 +254,6 @@ Implementation decisions and the resulting workflows were reviewed and tested du
 
 *AcadRoute — Organize Your Academic Journey.*
 
-[View the repository on GitHub](https://github.com/ElmanTouhid/AcadRoute)
+[Open AcadRoute Live](https://acad-route.vercel.app/) · [View the repository on GitHub](https://github.com/ElmanTouhid/AcadRoute)
 
 </div>
