@@ -1,89 +1,68 @@
-
 <div align="center">
 
 # 🎓 AcadRoute
 
 ### Your Academic Life. One Organized Workspace.
 
-A modern academic workspace built with React, Firebase Authentication, and Cloud Firestore — designed to help students organize their academic activities and personal notes.
+A responsive academic workspace for verified institutional users. Create an account with an `@ac.bd` email, verify it, and manage personal study notes in the cloud.
 
-<br/>
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Firebase](https://img.shields.io/badge/Firebase-13-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Backend-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-<br/>
-
-**[🌐 Live Demo](YOUR_DEPLOYED_URL) · [📂 Source Code](https://github.com/ElmanTouhid/AcadRoute)**
+**[📂 GitHub Repository](https://github.com/ElmanTouhid/AcadRoute) · Deployment: Vercel**
 
 </div>
 
 ---
 
-## ✨ Overview
+## ✨ About AcadRoute
 
-AcadRoute is a student-focused academic workspace that provides a simple and organized environment for managing personal study notes.
+AcadRoute is a student-focused workspace built as a React Single Page Application. It combines academic email verification, protected routes, and cloud-backed note management in one straightforward interface.
 
-Built as a React Single Page Application (SPA), the project combines a responsive interface with Firebase Authentication and Cloud Firestore to deliver a secure, persistent experience.
-
-Whether you're recording important ideas, organizing study materials, or keeping track of academic information, AcadRoute brings everything together in one place.
+The project was developed for the **MP5–MP6 Combined Mini Project**, demonstrating modern frontend development, reusable components, client-side routing, Firebase Authentication, Firestore CRUD operations, and database security rules.
 
 ## 🚀 Features
 
-| Feature | Description |
+| Feature | What it does |
 |---|---|
-| 🔐 Academic Authentication | Register and sign in using academic email addresses ending in `@ac.bd`. |
-| ✉️ Email Verification | Verify your academic email before accessing the private workspace. |
-| 🛡️ Protected Routes | Restrict dashboard and notes access to verified academic users. |
-| 📝 Create Notes | Write and save personal notes with titles and content. |
-| 📖 Read Notes | View your saved notes in an organized layout. |
-| ✏️ Edit Notes | Update existing notes whenever needed. |
-| 🗑️ Delete Notes | Remove notes you no longer need. |
-| ☁️ Cloud Storage | Store notes in Cloud Firestore and retrieve them after refreshing. |
-| 👤 Private Workspace | Each user can access only their own notes. |
-| 📱 Responsive Design | A clean interface designed for desktop and mobile screens. |
+| 🔐 Academic registration | Accepts email addresses ending in `@ac.bd`, including institutional subdomains. |
+| ✉️ Email verification | Sends a Firebase verification email and requires verification before access. |
+| 🛡️ Protected workspace | Restricts Dashboard and Notes pages to verified academic users. |
+| 📝 Create and read | Create notes and view saved notes in a responsive card layout. |
+| ✏️ Update and delete | Edit or remove existing notes. |
+| ☁️ Cloud persistence | Stores notes in Cloud Firestore and restores them after refresh. |
+| 👤 Per-user ownership | Associates every note with its owner's Firebase UID. |
+| 📱 Responsive UI | Adapts the workspace to desktop and mobile screens. |
 
-## 🛠️ Technology Stack
+## 🧰 Technology
 
-### Frontend
-- React
-- Vite
+**Frontend**
+- React 19 and Vite
 - React Router DOM
-- Tailwind CSS
-- Reusable UI components
+- Tailwind CSS 4
+- Reusable Button, Input, and Textarea components
 
-### Backend & Authentication
-- Firebase Authentication
+**Backend services**
+- Firebase Authentication (Email/Password)
 - Cloud Firestore
 - Firebase Web SDK
 
-### Development Tools
-- Git
-- GitHub
-- npm
-- VS Code
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 AcadRoute/
-│
 ├── public/
-│
 ├── src/
 │   ├── assets/
-│   │
 │   ├── components/
 │   │   ├── button.jsx
 │   │   ├── input.jsx
 │   │   ├── textarea.jsx
 │   │   └── navbar.jsx
-│   │
 │   ├── lib/
 │   │   └── utils.js
-│   │
 │   ├── pages/
 │   │   ├── Home.jsx
 │   │   ├── Login.jsx
@@ -91,52 +70,38 @@ AcadRoute/
 │   │   ├── Dashboard.jsx
 │   │   ├── Notes.jsx
 │   │   └── NotFound.jsx
-│   │
 │   ├── firebase.js
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
-│
 ├── .env.example
 ├── .gitignore
 ├── index.html
 ├── package.json
+├── vercel.json
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## ⚡ Run Locally
 
-Follow these steps to run AcadRoute locally.
-
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/ElmanTouhid/AcadRoute.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd AcadRoute
 ```
 
-### 3. Install Dependencies
+### 2. Install packages
 
 ```bash
 npm install
 ```
 
-### 4. Configure Environment Variables
+### 3. Configure Firebase
 
-Create a `.env` file in the root directory.
+Create a Firebase project at [Firebase Console](https://console.firebase.google.com/), register a Web App, and copy its configuration values.
 
-Copy the structure from `.env.example`:
-
-```bash
-cp .env.example .env
-```
-
-Add your Firebase project configuration:
+Create a local `.env` file in the project root using `.env.example` as the template:
 
 ```env
 VITE_FIREBASE_API_KEY=your_api_key
@@ -144,133 +109,145 @@ VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your_project_id
 VITE_FIREBASE_STORAGE_BUCKET=your_project.firebasestorage.app
 VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-VITE_FIREBASE_APP_ID=your_app_id
+VITE_FIREBASE_APP_ID=your_firebase_app_id
 ```
 
-Replace the placeholder values with your own Firebase Web App configuration.
+Replace each placeholder with the corresponding Firebase Web App value. Do not commit your real `.env` file.
 
-**Important:** Never commit your actual `.env` file to GitHub.
+### 4. Enable Firebase Authentication
 
-### 5. Start the Development Server
+In Firebase Console:
 
-```bash
-npm run dev
-```
+1. Open **Authentication → Sign-in method**.
+2. Enable **Email/Password**.
+3. Open **Settings → Authorized domains**.
+4. Keep `localhost` authorized for local development. Add your Vercel production domain after deployment.
 
-Open the local URL displayed in your terminal.
+Registration and login validate the `@ac.bd` email domain in the application. Email verification is checked before the private workspace is shown.
 
-## 🔥 Firebase Configuration
+### 5. Create the Firestore database
 
-AcadRoute uses Firebase for authentication and cloud data storage.
+Create a Cloud Firestore database. AcadRoute uses one collection named `notes`.
 
-### Authentication Setup
-
-1. Create a project in the [Firebase Console](https://console.firebase.google.com/).
-2. Register a Web App.
-3. Enable Email/Password authentication.
-4. Configure authorized domains.
-5. Add your Firebase configuration to `.env`.
-
-**Academic Email Restriction**
-
-Registration accepts academic email addresses ending in `@ac.bd`, including institutional subdomains.
-
-Examples:
-
-- `student@university.ac.bd`
-- `student@iiuc.ac.bd`
-
-Email verification is required before accessing the private workspace.
-
-### Firestore Database
-
-AcadRoute uses exactly one Firestore collection:
+Each document has this structure:
 
 ```text
 notes/
-   └── document_id/
-       ├── title: string
-       ├── content: string
-       ├── userId: string
-       └── createdAt: timestamp
+  └── documentId/
+      ├── title: string
+      ├── content: string
+      ├── userId: string
+      └── createdAt: timestamp
 ```
 
-Each note is associated with its owner's Firebase UID.
+### 6. Apply Firestore Security Rules
 
-### Firestore Security Rules
+In **Firestore Database → Rules**, publish the following rules:
 
-The database applies security rules to ensure:
+```javascript
+rules_version = '2';
 
-- Only authenticated users can access notes.
-- Users must have verified academic email addresses.
-- Users can read only their own notes.
-- Users can create notes associated with their own UID.
-- Users can update and delete only their own notes.
-- Note fields and data types are validated.
+service cloud.firestore {
+  match /databases/{database}/documents {
 
-The Firestore rules must be configured in the Firebase Console before using the application.
+    function isVerifiedAcademic() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.matches(
+          '^[^@]+@([A-Za-z0-9-]+\\.)*[aA][cC]\\.[bB][dD]$'
+        );
+    }
 
-## 🧪 Testing
+    match /notes/{noteId} {
+      allow read: if isVerifiedAcademic()
+        && resource.data.userId == request.auth.uid;
 
-The following application workflows were tested locally:
+      allow create: if isVerifiedAcademic()
+        && request.resource.data.keys().hasAll([
+          'title', 'content', 'userId', 'createdAt'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'title', 'content', 'userId', 'createdAt'
+        ])
+        && request.resource.data.title is string
+        && request.resource.data.content is string
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.createdAt == request.time;
+
+      allow update: if isVerifiedAcademic()
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.keys().hasOnly([
+          'title', 'content', 'userId', 'createdAt'
+        ])
+        && request.resource.data.title is string
+        && request.resource.data.content is string;
+
+      allow delete: if isVerifiedAcademic()
+        && resource.data.userId == request.auth.uid;
+    }
+  }
+}
+```
+
+These rules enforce authentication, verified academic email, document ownership, and the required note fields. The application uses Firestore's `serverTimestamp()` when creating a note.
+
+## 🌐 Deploy to Vercel
+
+1. Push the repository to GitHub.
+2. Sign in to [Vercel](https://vercel.com/) with GitHub.
+3. Select **Add New → Project** and import `ElmanTouhid/AcadRoute`.
+4. Keep the detected Vite framework preset.
+5. Confirm the build command is `npm run build` and output directory is `dist`.
+6. In **Environment Variables**, add all six variables from the Firebase configuration:
+   - `VITE_FIREBASE_API_KEY`
+   - `VITE_FIREBASE_AUTH_DOMAIN`
+   - `VITE_FIREBASE_PROJECT_ID`
+   - `VITE_FIREBASE_STORAGE_BUCKET`
+   - `VITE_FIREBASE_MESSAGING_SENDER_ID`
+   - `VITE_FIREBASE_APP_ID`
+7. Deploy the project.
+8. Copy the assigned Vercel domain and add it under Firebase Authentication's **Authorized domains**.
+9. Redeploy if you change environment variables.
+
+The included `vercel.json` rewrite sends SPA routes to the React entry point, so refreshing routes such as `/dashboard` and `/notes` works on Vercel.
+
+## 🧪 Local Verification
+
+The following workflows have been manually tested in the local development environment:
 
 - [x] Academic email registration
 - [x] Email verification
-- [x] User login
-- [x] Protected dashboard access
-- [x] Create notes
-- [x] Read saved notes
-- [x] Update notes
-- [x] Delete notes
-- [x] Notes persistence after refreshing
-- [x] Sign out
-- [x] Protected route redirection
+- [x] Login after verification
+- [x] Dashboard and Notes route protection
+- [x] Create, read, update, and delete notes
+- [x] Notes persist after a browser refresh
+- [x] Sign out and redirect from protected routes
 
-## 🌍 Deployment
-
-AcadRoute can be deployed using platforms such as Vercel.
-
-General deployment steps:
-
-1. Push the project to GitHub.
-2. Import the repository into Vercel.
-3. Configure all six Firebase environment variables in Vercel.
-4. Deploy the application.
-5. Add the deployed domain to Firebase Authentication's authorized domains.
-
-Make sure the production environment variables are configured before deployment.
+A production deployment should be tested again using its Vercel URL.
 
 ## 🤖 AI Development Log
 
-AI assistance was used during development as a learning and productivity tool.
+AI assistance was used as a development and learning aid for:
+- Understanding React components, hooks, and routing.
+- Building and refining reusable UI components.
+- Integrating Firebase Authentication and email verification.
+- Connecting Firestore for user-specific note CRUD.
+- Writing and reviewing Firestore security rules.
+- Troubleshooting and preparing project documentation.
 
-The development process included:
-
-- Understanding React components, hooks, and application structure.
-- Implementing reusable UI components and navigation.
-- Integrating Firebase Authentication.
-- Implementing academic email validation and email verification.
-- Connecting Cloud Firestore for note management.
-- Configuring database security rules.
-- Debugging errors and testing application workflows.
-- Preparing project documentation.
-
-All major implementation steps were reviewed and tested locally during development.
-
-## 🎯 Project Objective
-
-The main objective of AcadRoute is to demonstrate practical knowledge of modern frontend development, React state management, client-side routing, authentication, cloud database integration, and secure user-specific data handling.
-
-This project was developed as part of the **MP5–MP6 Combined Mini Project**.
+Implementation decisions and the resulting workflows were reviewed and tested during development.
 
 ---
 
 <div align="center">
 
-### Built with 💙 by Elman Touhid
+**Built with 💙 by Elman Touhid**
 
-**AcadRoute — Organize Your Academic Journey.**
+*AcadRoute — Organize Your Academic Journey.*
 
-[GitHub Repository](https://github.com/ElmanTouhid/AcadRoute)
+[View the repository on GitHub](https://github.com/ElmanTouhid/AcadRoute)
 
 </div>
