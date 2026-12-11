@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/button'
+import { Input } from '@/components/input'
 
 function Register() {
   const [showPassword, setShowPassword] = useState(false)
@@ -31,11 +32,10 @@ function Register() {
               Full Name
             </label>
 
-            <input
+            <Input
               id="name"
               type="text"
               placeholder="Enter your full name"
-              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
               required
             />
           </div>
@@ -45,12 +45,10 @@ function Register() {
               Academic Email
             </label>
 
-            <input
+            <Input
               id="email"
               type="email"
               placeholder="you@university.ac.bd"
-              pattern="^[^@\s]+@[^@\s]+\.ac\.bd$"
-              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
               required
             />
 
@@ -65,12 +63,11 @@ function Register() {
             </label>
 
             <div className="relative">
-              <input
+              <Input
                 id="password"
                 type={showPassword ? 'text' : 'password'}
                 placeholder="Create a password"
                 minLength={6}
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 pr-20 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
                 required
               />
 
@@ -90,15 +87,13 @@ function Register() {
             </label>
 
             <div className="relative">
-              <input
+              <Input
                 id="confirmPassword"
                 type={showConfirmPassword ? 'text' : 'password'}
                 placeholder="Confirm your password"
                 minLength={6}
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 pr-20 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
                 required
               />
-
               <button
                 type="button"
                 onClick={() => setShowConfirmPassword(!showConfirmPassword)}
