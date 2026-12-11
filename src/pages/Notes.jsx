@@ -1,6 +1,8 @@
 
 import { useState } from 'react'
 import { Button } from '@/components/button'
+import { Input } from '@/components/input'
+import { Textarea } from '@/components/textarea'
 
 function Notes() {
   const [notes, setNotes] = useState([])
@@ -89,13 +91,12 @@ function Notes() {
                 Note Title
               </label>
 
-              <input
+              <Input
                 id="noteTitle"
                 type="text"
                 placeholder="Enter your note title"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
-                className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
                 required
               />
             </div>
@@ -105,13 +106,12 @@ function Notes() {
                 Note Content
               </label>
 
-              <textarea
+              <Textarea
                 id="noteContent"
                 rows={5}
                 placeholder="Write your thoughts here..."
                 value={content}
                 onChange={(e) => setContent(e.target.value)}
-                className="w-full resize-y rounded-lg border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
                 required
               />
             </div>
