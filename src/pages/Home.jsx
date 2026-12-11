@@ -1,4 +1,4 @@
-import { Button } from 'AcadRoute/src/components/button'
+import { Button } from '@/components/button'
 
 function Home() {
   return (
