@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Button } from '@/components/button'
+import { Input } from '@/components/input'
 
 function Login() {
   const [showPassword, setShowPassword] = useState(false)
@@ -30,11 +31,11 @@ function Login() {
               Academic Email
             </label>
 
-            <input
+            <Input
               id="email"
               type="email"
               placeholder="you@university.ac.bd"
-              className="w-full rounded-lg border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+              autoComplete="email"
               required
             />
           </div>
