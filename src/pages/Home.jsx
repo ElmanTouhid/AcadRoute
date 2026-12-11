@@ -1,3 +1,5 @@
+import { Button } from 'AcadRoute/src/components/button'
+
 function Home() {
   return (
     <div className="min-h-screen bg-slate-100 p-10">
@@ -8,6 +10,10 @@ function Home() {
       <p className="mt-4 text-lg text-slate-600">
         Your course prerequisite planner.
       </p>
+
+      <Button className="mt-6">
+        Get Started
+      </Button>
     </div>
   )
 }
