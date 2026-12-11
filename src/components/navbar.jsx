@@ -1,9 +1,36 @@
 
-import { useState } from 'react'
-import { NavLink, Link } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { NavLink, Link, useNavigate } from 'react-router-dom'
+import { onAuthStateChanged, signOut } from 'firebase/auth'
+import { auth } from '@/firebase'
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
+  const [user, setUser] = useState(null)
+
+  const navigate = useNavigate()
+
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+      if (currentUser?.emailVerified) {
+        setUser(currentUser)
+      } else {
+        setUser(null)
+      }
+    })
+
+    return () => unsubscribe()
+  }, [])
+
+  async function handleSignOut() {
+    try {
+      await signOut(auth)
+      setMenuOpen(false)
+      navigate('/')
+    } catch (error) {
+      console.error('Sign out failed:', error)
+    }
+  }
 
   const navLinks = [
     { name: 'Home', path: '/', end: true },
@@ -86,6 +113,27 @@ function Navbar() {
           background: #2464d8;
         }
 
+        .navbar-email {
+          color: #b9c4d8;
+          font-size: 12px;
+          overflow-wrap: anywhere;
+        }
+
+        .logout-button {
+          color: white;
+          background: #3478f6;
+          border: 0;
+          padding: 10px 18px;
+          border-radius: 8px;
+          font-size: 14px;
+          font-weight: 600;
+          cursor: pointer;
+        }
+
+        .logout-button:hover {
+          background: #2464d8;
+        }
+
         .menu-toggle {
           display: none;
           background: transparent;
@@ -153,21 +201,38 @@ function Navbar() {
         </nav>
 
         <div className={`navbar-actions ${menuOpen ? 'open' : ''}`}>
-          <Link
-            to="/login"
-            className="login-link"
-            onClick={() => setMenuOpen(false)}
-          >
-            Login
-          </Link>
+          {user ? (
+            <>
+              <span className="navbar-email">
+                {user.email}
+              </span>
 
-          <Link
-            to="/register"
-            className="register-link"
-            onClick={() => setMenuOpen(false)}
-          >
-            Get Started
-          </Link>
+              <button
+                className="logout-button"
+                onClick={handleSignOut}
+              >
+                Sign Out
+              </button>
+            </>
+          ) : (
+            <>
+              <Link
+                to="/login"
+                className="login-link"
+                onClick={() => setMenuOpen(false)}
+              >
+                Login
+              </Link>
+
+              <Link
+                to="/register"
+                className="register-link"
+                onClick={() => setMenuOpen(false)}
+              >
+                Get Started
+              </Link>
+            </>
+          )}
         </div>
       </header>
     </>
